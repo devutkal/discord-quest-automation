@@ -1,6 +1,5 @@
 <h1 align="center">🎮 Discord Quest Automation</h1>
 <h2 align="center">A JavaScript Console Script for Automated Completion Discord Quest</h2>
-<h3 align="center">Features • Installation • Usage • Disclaimer • License</h3>
 
 <h3 align="center">⚠️ FOR EDUCATIONAL PURPOSES ONLY ⚠️</h3>
 
